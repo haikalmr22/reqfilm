@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GDRIVE FILM - layanan permintaan judul tayangan dewasa yang legal dan berlisensi.">
+  <title>GDRIVE FILM | Request Tayangan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="GDRIVE FILM beranda">
+      <span class="brand-mark">G</span>
+      <span>GDRIVE <b>FILM</b></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#request">Request</a>
+      <a href="#status">Cek Status</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="beranda">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> LAYANAN REQUEST TAYANGAN</span>
+        <h1>Cari judul yang kamu inginkan. <em>Ajukan request-nya.</em></h1>
+        <p class="hero-text">Kirim judul tayangan yang ingin kamu cari. Admin akan memeriksa ketersediaannya dan menghubungimu melalui WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#request">Ajukan Request <span>↗</span></a>
+          <a class="text-link" href="#cara-kerja">Pelajari cara kerja <span>↓</span></a>
+        </div>
+        <div class="trust-line"><span>18+</span> Khusus pengunjung dewasa. Permintaan diproses setelah pemeriksaan admin.</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi abstrak layar hiburan">
+        <div class="art-glow"></div>
+        <div class="screen-card">
+          <div class="screen-top"><span></span><span></span><span></span><small>GDRIVE / REQUEST</small></div>
+          <div class="screen-content">
+            <div class="play-icon">▶</div>
+            <div class="screen-lines"><i></i><i></i><i></i></div>
+            <span class="screen-caption">YOUR TITLE, YOUR REQUEST</span>
+          </div>
+        </div>
+        <div class="floating-note"><span class="note-icon">✓</span><span><b>Request mudah</b><small>Langsung ke admin</small></span></div>
+      </div>
+    </section>
+
+    <section class="how section" id="cara-kerja">
+      <div class="section-heading">
+        <span class="eyebrow">PROSES SEDERHANA</span>
+        <h2>Empat langkah, tanpa berbelit.</h2>
+        <p>Isi permintaanmu, lalu admin akan membantu mengecek ketersediaan.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Tulis judul</h3><p>Masukkan judul tayangan yang ingin kamu cari.</p></article>
+        <article class="step"><span class="step-no">02</span><div class="step-icon">↗</div><h3>Kirim request</h3><p>Form akan menyiapkan pesan untuk dikirim ke WhatsApp admin.</p></article>
+        <article class="step"><span class="step-no">03</span><div class="step-icon">◷</div><h3>Tunggu pengecekan</h3><p>Admin memeriksa ketersediaan dan kelayakan distribusinya.</p></article>
+        <article class="step"><span class="step-no">04</span><div class="step-icon">✓</div><h3>Dapatkan kabar</h3><p>Admin menghubungi kamu untuk menyampaikan hasil request.</p></article>
+      </div>
+    </section>
+
+    <section class="request-section section" id="request">
+      <div class="request-intro">
+        <span class="eyebrow">FORM PERMINTAAN</span>
+        <h2>Ada judul yang dicari?</h2>
+        <p>Lengkapi informasi di samping. Setelah tombol ditekan, WhatsApp akan terbuka dengan pesan request yang sudah disiapkan.</p>
+        <div class="privacy-note"><span>ⓘ</span><p>Jangan kirim data pribadi sensitif. Request hanya diproses untuk tayangan dewasa yang legal, berlisensi, dan dibuat dengan persetujuan seluruh pihak yang terlibat.</p></div>
+      </div>
+      <form class="request-card" id="requestForm">
+        <label for="customerName">Nama / username <span>*</span></label>
+        <input id="customerName" name="customerName" type="text" placeholder="Masukkan nama atau username" maxlength="50" required>
+        <label for="filmTitle">Judul tayangan <span>*</span></label>
+        <input id="filmTitle" name="filmTitle" type="text" placeholder="Tulis judul yang ingin dicari" maxlength="120" required>
+        <label for="filmCode">Kode / detail tambahan <small>(opsional)</small></label>
+        <textarea id="filmCode" name="filmCode" rows="3" placeholder="Kode, tahun rilis, atau detail pembeda..." maxlength="300"></textarea>
+        <label class="check-row"><input type="checkbox" id="adultConfirm" required><span>Saya berusia minimal 18 tahun dan memahami ketentuan layanan.</span></label>
+        <button class="button button-dark button-full" type="submit">Kirim Request via WhatsApp <span>↗</span></button>
+        <p class="form-foot">Dengan mengirim request, kamu akan diarahkan ke WhatsApp admin.</p>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section class="status-section section" id="status">
+      <div class="status-card">
+        <div class="status-symbol">⌁</div>
+        <div>
+          <span class="eyebrow">PANTAU PERMINTAAN</span>
+          <h2>Ingin menanyakan status request?</h2>
+          <p>Masukkan kode request yang diberikan admin. Tombol di bawah akan membuka WhatsApp dengan pesan pengecekan status.</p>
+        </div>
+        <form id="statusForm" class="status-form">
+          <label class="sr-only" for="requestCode">Kode request</label>
+          <input id="requestCode" type="text" placeholder="Contoh: GDF-001" maxlength="40" required>
+          <button class="button button-dark" type="submit">Tanyakan Status <span>↗</span></button>
+        </form>
+        <p class="status-disclaimer">Status belum ditampilkan otomatis di website. Admin mengonfirmasi pembaruan melalui WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="faq section">
+      <div class="section-heading"><span class="eyebrow">INFO LAYANAN</span><h2>Pertanyaan umum.</h2></div>
+      <div class="faq-list">
+        <details><summary>Apakah semua judul pasti tersedia?</summary><p>Tidak. Admin akan memeriksa ketersediaan setiap permintaan. Pengajuan bukan jaminan bahwa tayangan tersedia.</p></details>
+        <details><summary>Berapa lama request diproses?</summary><p>Waktu pengecekan bergantung pada antrean dan informasi judul yang diberikan. Hubungi admin melalui WhatsApp untuk menanyakan perkembangan.</p></details>
+        <details><summary>Bagaimana cara mengetahui status request?</summary><p>Simpan kode request dari admin, lalu masukkan pada bagian Cek Status untuk mengirim pertanyaan melalui WhatsApp.</p></details>
+        <details><summary>Apakah semua jenis konten diterima?</summary><p>Tidak. Hanya materi yang legal, berlisensi, melibatkan orang dewasa, dan dibuat dengan persetujuan semua pihak yang dapat dipertimbangkan. Konten ilegal atau eksploitatif tidak diterima.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#beranda"><span class="brand-mark">G</span><span>GDRIVE <b>FILM</b></span></a>
+    <p>© <span id="year"></span> GDRIVE FILM. Layanan informasi dan request tayangan.</p>
+    <span class="footer-age">18+ · Konten dewasa legal saja</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
